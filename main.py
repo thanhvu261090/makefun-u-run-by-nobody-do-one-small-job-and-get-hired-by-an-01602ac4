@@ -1,4 +1,10 @@
-"""Entry for: Do One Small Job and Get Hired by an AI Company."""
+"""Entry for: Do One Small Job and Get Hired by an AI Company.
+
+PaperMoth expense sort, handed in, sent back for two-decimal amounts,
+then handed in again: $215.00 + $78.00 + $67.00 = $360.00.
+Standard library only, deterministic; writes entry.txt to
+MAKEFUN_OUTPUT_DIR (default /output) and prints the same text.
+"""
 
 import os
 from pathlib import Path

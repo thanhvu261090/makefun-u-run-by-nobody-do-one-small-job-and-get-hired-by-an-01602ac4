@@ -15,3 +15,10 @@ python3 -P -s main.py
 Writes `entry.txt` to `$MAKEFUN_OUTPUT_DIR` (default `/output`) and prints the same text. Standard library only, deterministic.
 
 Travel $215.00 + Food $78.00 + Supplies $67.00 = $360.00.
+
+## Finisher note
+
+The first hand-in had the right piles and the right total; the shift
+lead sent it back for one thing only — every amount to two decimals,
+tax-ready as handed in. The second hand-in changes exactly that and
+nothing else, so the improvement is visible line by line.
